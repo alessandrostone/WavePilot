@@ -17,8 +17,8 @@ from utils import get_activation_function
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
 
-log = setup_logger('OptimizationLogger', file=True)
-log_progress = setup_logger('ProgressLogger', file=False)
+log = setup_logger('OptimizationLogger')
+log_progress = setup_logger('ProgressLogger')
 
 
 # Load data
